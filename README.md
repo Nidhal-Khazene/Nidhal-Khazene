@@ -16,15 +16,13 @@
 
 ## Tech Stack
 
-**Mobile** — Flutter · Dart · BLoC · Cubit  
+**Mobile** — Flutter, Dart, Android, iOS.  
 
-**Cloud & Backend** — Firebase (Auth, Firestore, Storage, Hosting, Analytics, Crashlytics) · AppSync · REST
+**Backend & Databases** — PHP, Laravel, Hive, SQLite, MongoDB, and PostgreSQL.
 
-**Architecture** — Clean Architecture · MVVM 
+**Architectures & State Management** — MVVM, MVC, Clean Architecture, GetX, Bloc, and Cubit. 
 
-**DevOps & Tools & AI** — Git  · GitHub Actions · Trello · Postman · VScode · Xcode · Android Studio · Antigravity IDE
+**DevOps & Tools & AI** — Antigravity IDE, Xcode, Android Studio, VS Code, Figma, Trello, Git, GitHub, and Postman.
 
-**Databases** —  Hive · Shared Preferences
-
-**Other** — Push Notifications · Unit Testing · Google Maps · App Publishing · Payments
+**Other** — Push Notifications, Unit Testing, Google Maps, App Publishing, and Payments.
 
