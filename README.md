@@ -18,9 +18,9 @@
 
 **Mobile** — Flutter, Dart, Android, iOS.  
 
-**Backend & Databases** — PHP, Laravel, Hive, SQLite, MongoDB, and PostgreSQL.
+**Backend & Databases** — PHP, Laravel, Hive, SQLite, and PostgreSQL.
 
-**Architectures & State Management** — MVVM, MVC, Clean Architecture, GetX, Bloc, and Cubit. 
+**Architectures & State Management** — MVVM, Clean Architecture, Bloc, and Cubit. 
 
 **DevOps & Tools & AI** — Antigravity IDE, Xcode, Android Studio, VS Code, Figma, Trello, Git, GitHub, and Postman.
 
