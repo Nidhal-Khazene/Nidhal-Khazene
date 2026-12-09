@@ -8,6 +8,7 @@
   
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nidhal.khazene@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=213669467251&text&type=phone_number&app_absent=0)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Nidhal+Khazene)
 
 
 </div>
@@ -25,5 +26,3 @@
 **DevOps & Tools & AI** — Antigravity IDE, Xcode, Android Studio, VS Code, Figma, Trello, Git, GitHub, and Postman.
 
 **Other** — Push Notifications, Unit Testing, Google Maps, App Publishing, and Payments.
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](YOUR_GOOGLE_PLAY_URL_HERE)
