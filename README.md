@@ -26,3 +26,4 @@
 
 **Other** — Push Notifications, Unit Testing, Google Maps, App Publishing, and Payments.
 
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](YOUR_GOOGLE_PLAY_URL_HERE)
