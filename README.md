@@ -21,7 +21,7 @@
 
 **Backend & Databases** — PHP, Laravel RESTful API, Hive, SQLite, and PostgreSQL.
 
-**Architectures & State Management** — MVVM, Clean Architecture, Bloc, and Cubit. 
+**Architectures & State Management** — MVVM, MVC, Clean Architecture, Bloc, and Cubit. 
 
 **DevOps & Tools & AI** — Antigravity IDE, Xcode, Android Studio, VS Code, Figma, Trello, Git, GitHub, and Postman.
 
